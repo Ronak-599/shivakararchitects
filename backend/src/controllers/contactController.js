@@ -5,8 +5,8 @@ import { EMAIL, str, clip } from '../utils/text.js';
 export async function contact(req, res) {
   const b = req.body || {};
   // honeypot: bots fill the hidden field; real visitors never see it
-  if (str(b.hp_extra_note) || str(b.website)) {
-    console.warn('Contact form dropped by honeypot filter');
+  if (b.hp_agree) {
+    console.warn('Contact form dropped by honeypot filter (hidden checkbox ticked)');
     return res.status(201).json({ ok: true });
   }
   const data = {

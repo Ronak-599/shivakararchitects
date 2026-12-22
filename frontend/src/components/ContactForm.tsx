@@ -34,7 +34,7 @@ export default function ContactForm() {
           <input name="name" required placeholder="Name" maxLength={120} />
           <input name="email" required type="email" placeholder="Email" />
           <input name="phone" type="tel" placeholder="Phone (optional)" maxLength={40} />
-          <input name="hp_extra_note" type="text" tabIndex={-1} autoComplete="off" data-lpignore="true" data-form-type="other" aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }} />
+          <input name="hp_agree" type="checkbox" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }} />
           <select name="type" aria-label="Enquiry type">
             <option>General enquiry</option>
             <option>New project</option>
