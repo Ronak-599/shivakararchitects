@@ -141,7 +141,7 @@ function Dashboard({ onLogout }: { onLogout: () => void }) {
             {shown.map(l => (
               <tr key={l.id} className={l.id === openId ? 'sel' : ''} onClick={() => setOpenId(l.id)}>
                 <td>{when(l.createdAt)}</td>
-                <td><b>{l.name}</b><small>{l.email}{l.phone ? ` · ${l.phone}` : ''}</small></td>
+                <td><b>{l.name}</b><small>{[l.phone, l.email].filter(Boolean).join(' · ')}</small></td>
                 <td>{l.type || '—'}<small>{l.message.slice(0, 70)}{l.message.length > 70 ? '…' : ''}</small></td>
                 <td><span className={`pill s-${l.status}`}>{l.status}</span>{l.mail?.status === 'failed' && <span className="pill s-lost" title={l.mail.error}>mail failed</span>}</td>
                 <td className={`pr-${l.priority}`}>{l.priority}</td>

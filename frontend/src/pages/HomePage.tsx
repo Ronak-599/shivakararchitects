@@ -9,12 +9,25 @@ import useFetch from '@/lib/useFetch';
 import { fetchNews } from '@/lib/api';
 import usePageMeta from '@/lib/usePageMeta';
 
+function Placeholder({ loading, count }: { loading: boolean; count: number }) {
+  if (!loading) return <p className="empty-note">Projects couldn’t be loaded right now. Please refresh in a moment.</p>;
+  return (
+    <>
+      {Array.from({ length: count }, (_, i) => (
+        <div key={i} className="skel" aria-hidden="true" />
+      ))}
+    </>
+  );
+}
+
 export default function HomePage() {
   usePageMeta(
     undefined,
     'At Shivakar Architects, we design timeless spaces where elegance meets functionality across architecture, interiors, engineering and construction.',
   );
-  const projects = useProjects().data ?? [];
+  const pState = useProjects();
+  const projects = pState.data ?? [];
+  const pending = pState.loading;
   const news = useFetch(fetchNews).data ?? [];
   const featured = FEATURED.map(id => projects.find(p => p.id === id)).filter(
     (p): p is NonNullable<typeof p> => Boolean(p),
@@ -83,7 +96,7 @@ export default function HomePage() {
           </ul>
         </div>
       </section>
-      <section style={{ paddingTop: 0 }}>
+      {(pending || pState.error || featured.length > 0) && <section style={{ paddingTop: 0 }}>
         <div className="sec-head">
           <h2>Featured projects</h2>
           <Link className="link" to="/projects">
@@ -94,9 +107,10 @@ export default function HomePage() {
           {featured.map(p => (
             <Card key={p.id} p={p} />
           ))}
+          {featured.length === 0 && <Placeholder loading={pending} count={2} />}
         </div>
-      </section>
-      <section>
+      </section>}
+      {(pending || pState.error || inProgress.length > 0) && <section>
         <div className="sec-head">
           <h2>Current sites</h2>
           <Link className="link" to="/projects">
@@ -107,8 +121,9 @@ export default function HomePage() {
           {inProgress.map(p => (
             <Card key={p.id} p={p} />
           ))}
+          {inProgress.length === 0 && <Placeholder loading={pending} count={2} />}
         </div>
-      </section>
+      </section>}
       <section style={{ paddingTop: 0, paddingBottom: 'clamp(52px, 6vw, 88px)' }}>
         <div className="sec-head">
           <h2>News</h2>

@@ -32,8 +32,18 @@ export default function ContactForm() {
       ) : (
         <>
           <input name="name" required placeholder="Name" maxLength={120} />
-          <input name="email" required type="email" placeholder="Email" />
-          <input name="phone" type="tel" placeholder="Phone (optional)" maxLength={40} />
+          <input
+            name="phone"
+            required
+            type="tel"
+            inputMode="tel"
+            autoComplete="tel"
+            placeholder="Phone"
+            pattern="[0-9+\-\s()]{10,20}"
+            title="Enter a valid phone number (at least 10 digits)"
+            maxLength={40}
+          />
+          <input name="email" type="email" autoComplete="email" placeholder="Email (optional)" />
           <input name="hp_agree" type="checkbox" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }} />
           <select name="type" aria-label="Enquiry type">
             <option>General enquiry</option>

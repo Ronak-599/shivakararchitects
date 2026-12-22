@@ -4,7 +4,7 @@ import usePageMeta from '@/lib/usePageMeta';
 export default function ContactPage() {
   usePageMeta(
     'Contact',
-    'Get in touch with Shivakar Architects in Pune, Mumbai or Dubai to discuss a new architectural or interior project.',
+    'Get in touch with Shivakar Architects in Rahuri or Pune to discuss a new architectural or interior project.',
   );
   return (
     <>
@@ -17,29 +17,29 @@ export default function ContactPage() {
           <ContactForm />
           <div className="offices" style={{ gridTemplateColumns: '1fr' }}>
             <div>
-              <h3>Pune (HQ)</h3>
+              <h3>Pune Office</h3>
               <p>
-                12 Studio Lane, Koregaon Park
+                Laxmi Emerald, B-803, Lane No. 13,
                 <br />
-                Pune 411001, India
-                <br />
-                +91 20 0000 0000
+                Lohegaon, Pune, Maharashtra 411047
               </p>
             </div>
             <div>
-              <h3>Mumbai</h3>
+              <h3>Rahuri Office</h3>
               <p>
-                8th Floor, Bandra Kurla Complex
+                Shop No. 7, Guldagad Complex,
                 <br />
-                Mumbai 400051, India
+                Pragati Vidyalay Road, Rahuri,
+                <br />
+                Tal. Rahuri, Dist. Ahmednagar (M.S.)
+                <br />
+                Pin - 413705
               </p>
             </div>
             <div>
-              <h3>Dubai</h3>
+              <h3>Phone</h3>
               <p>
-                Office 504, Business Bay
-                <br />
-                Dubai, UAE
+                <a href="tel:+919403988146">+91 94039 88146</a>
               </p>
             </div>
           </div>

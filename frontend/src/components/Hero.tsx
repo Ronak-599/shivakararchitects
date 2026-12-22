@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
 import type { Project } from '@/types';
 
@@ -58,7 +58,11 @@ export default function Hero({ slides }: { slides: Project[] }) {
       }}
     >
       {slides.map((s, i) => (
-        <div key={s.id} className={`slide${i === cur ? ' on' : ''}`}>
+        <div
+          key={s.id}
+          className={`slide${i === cur ? ' on' : ''}`}
+          style={{ '--bgimg': `url("${s.img}")` } as CSSProperties}
+        >
           <img src={s.img} alt={s.name} />
         </div>
       ))}

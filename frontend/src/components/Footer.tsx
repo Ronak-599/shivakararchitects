@@ -80,16 +80,18 @@ export default function Footer({ projects }: { projects: Project[] }) {
             </Link>
           ))}
         </div>
-        <div>
-          <h4>Sectors</h4>
-          {sectors(projects)
-            .slice(0, 5)
-            .map(s => (
-              <Link key={s} to={`/projects?sector=${encodeURIComponent(s)}`}>
-                {s}
-              </Link>
-            ))}
-        </div>
+        {sectors(projects).length > 0 && (
+          <div>
+            <h4>Sectors</h4>
+            {sectors(projects)
+              .slice(0, 5)
+              .map(s => (
+                <Link key={s} to={`/projects?sector=${encodeURIComponent(s)}`}>
+                  {s}
+                </Link>
+              ))}
+          </div>
+        )}
         <div>
           <h4>Follow</h4>
           <a href="#">Instagram</a>

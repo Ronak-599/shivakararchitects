@@ -200,7 +200,19 @@ footer .base{display:flex;justify-content:space-between;border-top:1px solid #2a
  .news-list .row{grid-template-columns:1fr}.news-list .row .im{height:200px}
  footer .cols{grid-template-columns:1fr 1fr}
 }
-@media(max-width:560px){.grid,.people,.offices,.gal{grid-template-columns:1fr}.gal div:nth-child(3n+1){aspect-ratio:3/2}.hero .ctrl{display:none}}
+@media(max-width:560px){.grid,.people,.offices,.gal{grid-template-columns:1fr}.gal div:nth-child(3n+1){aspect-ratio:3/2}.hero .ctrl{display:none}
+ /* footer: brand full width, link groups side by side, tidy bottom bar */
+ footer{padding:48px var(--pad) 96px}
+ footer .cols{grid-template-columns:1fr 1fr;gap:32px 20px;margin-bottom:36px}
+ footer .cols>div:first-child{grid-column:1/-1}
+ footer .cols>div:first-child p{max-width:34ch;line-height:1.6}
+ footer h4{margin-bottom:10px}
+ footer a{padding:8px 0}
+ footer .base{flex-direction:column;align-items:flex-start;gap:8px;padding-top:18px}
+ .nl{max-width:420px}
+ .nl input{font-size:16px}
+ #top{right:16px;bottom:16px;width:42px;height:42px}
+}
 
 .soft{background:var(--soft)}
 [data-theme=dark] .people .im{filter:grayscale(1) brightness(.85)}
@@ -315,11 +327,30 @@ section[id]{scroll-margin-top:90px}
 .b-steps .q cite{display:block;margin-top:10px;font-style:normal;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
 @media(max-width:820px){
   .b-wrap{grid-template-columns:1fr;gap:0}
-  .b-left{top:var(--hh);z-index:2;background:var(--bg);padding-bottom:12px}
+  .build{padding-top:var(--hh)}
+  /* full-bleed opaque sticky header so the timeline never shows through or beside the card */
+  .b-left{top:var(--hh);z-index:2;background:var(--bg);margin:0 calc(var(--pad) * -1);padding:12px var(--pad) 14px;box-shadow:0 14px 14px -10px var(--bg)}
+  .b-left::after{content:'';position:absolute;left:0;right:0;top:100%;height:22px;background:linear-gradient(var(--bg),transparent);pointer-events:none}
   .b-left h2,.b-sub,.b-eyebrow{display:none}
-  .b-card{width:100%;aspect-ratio:16/10;max-height:42vh}
-  .b-steps{padding:8vh 0 12vh 46px}.b-steps li{min-height:44vh}
+  .b-card{width:100%;min-width:0;aspect-ratio:16/10;max-height:36vh;border-radius:16px;background:var(--soft)}
+  .b-num{left:16px;top:12px}
+  .b-num b{font-size:clamp(28px,8vw,40px)}
+  .b-num span{font-size:12px}
+  .b-cap{left:16px;right:16px;bottom:12px;font-size:10px;letter-spacing:.16em;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .b-steps{margin-left:18px;padding:6vh 0 12vh 46px}
+  .b-steps li{min-height:42vh}
   .b-steps li::before,.b-steps li::after{left:-44.5px}
+  .b-steps li::before{width:14px;height:14px}
+  .b-steps li.on::before{transform:translate(-50%,-50%) scale(2.6)}
+  .b-steps li::after{width:36px;height:36px;font-size:13px}
+  .b-steps h3{font-size:clamp(26px,7.5vw,34px)}
+  .b-steps .d{font-size:16px;max-width:none}
+  .b-steps .q p{font-size:18px}
+}
+@media(max-width:380px){
+  .b-card{max-height:32vh}
+  .b-steps{padding-left:42px}
+  .b-steps li::before,.b-steps li::after{left:-40.5px}
 }
 
 .b-steps .d{margin-top:14px;max-width:460px;color:var(--mute);font-size:clamp(16px,1.35vw,21px);line-height:1.55}
@@ -728,3 +759,80 @@ header.site:not(.solid) .nav a:hover,header.site:not(.solid) .nav a.on{color:#c3
 .thesis-grid button:hover img{transform:scale(1.05)}
 @media(max-width:960px){.thesis-body{grid-template-columns:1fr}.thesis-facts{position:static}}
 @media(max-width:700px){.thesis-points{grid-template-columns:1fr}.thesis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.thesis-lead{aspect-ratio:16/10}}
+
+/* loading / empty states for home sections */
+.skel{aspect-ratio:16/11;border-radius:6px;background:linear-gradient(100deg,var(--soft) 30%,color-mix(in srgb,var(--soft) 70%,var(--fg) 8%) 50%,var(--soft) 70%);background-size:200% 100%;animation:skel 1.4s linear infinite}
+@keyframes skel{to{background-position:-200% 0}}
+.empty-note{grid-column:1/-1;color:var(--mute);font-size:15px}
+@media(prefers-reduced-motion:reduce){.skel{animation:none}}
+
+/* mobile home polish */
+@media(max-width:960px){
+  /* nav links are hidden here, so the menu icon must always be visible */
+  header.site.has-nav:not(.collapsed) .burger{opacity:1;pointer-events:auto;transform:none}
+}
+@media(max-width:560px){
+  .sec-head{margin-bottom:22px;align-items:center}
+  .sec-head h2{font-size:clamp(26px,7.5vw,32px)}
+  .sec-head .link{font-size:13px;white-space:nowrap}
+  .feature{gap:22px}
+  .news-spotlight{padding:18px}
+}
+
+/* mobile header: menu icon top-left, logo next to it, search on the right */
+@media(max-width:960px){
+  header.site{gap:14px}
+  header.site .icons{display:contents}
+  header.site .burger,
+  header.site.has-nav:not(.collapsed) .burger,
+  header.site.has-nav.collapsed .burger{order:0;flex:none;opacity:1;pointer-events:auto;transform:none;transition:none;animation:none}
+  header.site .logo.brand{order:1;margin-right:auto}
+  header.site #sbtn{order:2;flex:none}
+  header.site .nav{display:none}
+  /* keep the header (and its menu icon) on screen at all times */
+  header.site,header.site.hide{transform:none}
+  /* open state: round close button stays top-left */
+  .menu-open header.site .burger{width:56px!important;height:56px!important;margin-left:-6px}
+  .menu-open header.site .burger i{left:15px!important;top:27px!important}
+  .menu-open header.site .logo.brand{visibility:hidden}
+}
+
+/* short / landscape phones: keep the laptop-style two-column process layout
+   (the stacked layout leaves almost no room for the steps) */
+@media(max-width:960px) and (max-height:560px) and (min-width:561px){
+  .build{padding-top:calc(var(--hh) + 8px)}
+  .b-wrap{grid-template-columns:minmax(0,.95fr) minmax(0,1fr);gap:28px;align-items:start}
+  .b-left{top:calc(var(--hh) + 8px);margin:0;padding:0 0 8px;background:none;box-shadow:none;z-index:2}
+  .b-left::after{display:none}
+  .b-left h2,.b-sub,.b-eyebrow{display:none}
+  .b-card{width:100%;min-width:0;max-height:calc(100vh - var(--hh) - 28px);aspect-ratio:3/2}
+  .b-steps{margin-left:18px;padding:10vh 0 14vh 44px}
+  .b-steps li{min-height:78vh}
+  .b-steps li::before,.b-steps li::after{left:-42.5px}
+  .b-steps h3{font-size:clamp(24px,4.4vw,34px)}
+  .b-steps .d{font-size:15px;max-width:34ch}
+}
+/* tiny heights in any orientation: shrink the sticky card so steps stay readable */
+@media(max-height:480px){
+  .b-card{max-height:30vh}
+}
+@media(max-height:560px) and (min-width:561px) and (max-width:960px){
+  .b-card{max-height:calc(100vh - var(--hh) - 28px)}
+}
+
+/* mobile hero: show the WHOLE photo (no side crop) over a blurred copy of itself */
+@media(max-width:700px){
+  .hero{height:100vh;height:100svh;min-height:520px}
+  .hero .slide::before{content:'';position:absolute;inset:-30px;background:var(--bgimg) center/cover no-repeat;filter:blur(26px) brightness(.55) saturate(1.1)}
+  .hero .slide img{position:absolute;left:0;top:calc(var(--hh) + 6px);width:100%;height:calc(100% - var(--hh) - 216px);object-fit:contain;transform:none!important;transition:none}
+  .hero::after{background:linear-gradient(180deg,rgba(0,0,0,.35) 0,transparent 22%,transparent 55%,rgba(0,0,0,.7) 100%)}
+  .hero .cap{left:var(--pad);right:var(--pad);bottom:84px;max-width:none}
+  .hero .cap .eyebrow{display:block;font-size:11px;letter-spacing:.18em;line-height:1.5}
+  .hero .cap h2{font-size:clamp(26px,8vw,36px);margin:6px 0 10px}
+  .hero .dots{bottom:22px}
+}
+@media(max-width:700px) and (max-height:600px){
+  .hero{height:auto;min-height:100svh}
+  .hero .slide img{height:calc(100% - var(--hh) - 170px)}
+  .hero .cap{bottom:70px}
+}

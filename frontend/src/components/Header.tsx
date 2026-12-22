@@ -89,8 +89,7 @@ const buildMenu = (projects: Project[]): MenuEntry[] => [
     IMG.d,
     [
       ['Pune', '/contact'],
-      ['Mumbai', '/contact'],
-      ['Dubai', '/contact'],
+      ['Rahuri', '/contact'],
     ],
   ],
 ];
@@ -158,6 +157,33 @@ export default function Header({
     };
   }, []);
 
+  // Mobile: swipe right opens the menu, swipe left closes it
+  useEffect(() => {
+    let sx = 0, sy = 0, ok = false;
+    const start = (e: TouchEvent) => {
+      const t = e.touches[0];
+      sx = t.clientX;
+      sy = t.clientY;
+      const el = e.target as HTMLElement;
+      ok = window.innerWidth <= 960 && !el.closest('.hero, input, textarea, [data-no-swipe]');
+    };
+    const end = (e: TouchEvent) => {
+      if (!ok) return;
+      const t = e.changedTouches[0];
+      const dx = t.clientX - sx;
+      const dy = Math.abs(t.clientY - sy);
+      if (dy > 60 || Math.abs(dx) < 70 || dy > Math.abs(dx) * 0.6) return;
+      if (dx > 0) setMenu(m => (search ? m : true));
+      else setMenu(false);
+    };
+    window.addEventListener('touchstart', start, { passive: true });
+    window.addEventListener('touchend', end, { passive: true });
+    return () => {
+      window.removeEventListener('touchstart', start);
+      window.removeEventListener('touchend', end);
+    };
+  }, [search]);
+
   const hovering = (on: boolean) => {
     if (window.scrollY <= 60 || menu) {
       if (!on) navHover.current = false;
@@ -181,7 +207,14 @@ export default function Header({
         onMouseEnter={() => hovering(true)}
         onMouseLeave={() => hovering(false)}
       >
-        <Link className="logo brand" to="/">
+        <Link
+          className="logo brand"
+          to="/"
+          onClick={() => {
+            setMenu(false);
+            setOpen(true);
+          }}
+        >
           <img src={mark} alt="Shivakar Architects" />
           <span>
             <b>Shivakar</b>

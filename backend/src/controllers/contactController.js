@@ -13,7 +13,9 @@ export async function contact(req, res) {
     name: clip(b.name, 120), email: clip(b.email, 200).toLowerCase(), phone: clip(b.phone, 40),
     type: clip(b.type, 60), message: clip(b.message, 5000), source: 'website',
   };
-  if (!data.name || !data.message || !EMAIL.test(data.email)) {
+  const digits = data.phone.replace(/\D/g, '');
+  // phone is required; email is optional but must be valid when given
+  if (!data.name || !data.message || digits.length < 10 || digits.length > 15 || (data.email && !EMAIL.test(data.email))) {
     return res.status(400).json({ error: 'Please check the details you entered.' });
   }
   const lead = await leads.create({ ...data, status: 'new', priority: 'normal', value: 0, notes: [], mail: { status: 'pending' } });

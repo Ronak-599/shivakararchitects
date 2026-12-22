@@ -21,7 +21,7 @@ export default function LeadPanel({ lead, onChange, onDelete, onClose }: {
       <button className="adm-x" onClick={onClose} aria-label="Close">×</button>
       <h2>{lead.name}</h2>
       <p className="adm-links">
-        <a href={`mailto:${lead.email}?subject=${encodeURIComponent('Re: your enquiry — Shivakar Architects')}`}>{lead.email}</a>
+        {lead.email ? <a href={`mailto:${lead.email}?subject=${encodeURIComponent('Re: your enquiry — Shivakar Architects')}`}>{lead.email}</a> : <span>No email</span>}
         {lead.phone && <a href={`tel:${lead.phone}`}>{lead.phone}</a>}
         {lead.phone && <a href={`https://wa.me/${lead.phone.replace(/\D/g, '')}`} target="_blank" rel="noreferrer">WhatsApp</a>}
       </p>

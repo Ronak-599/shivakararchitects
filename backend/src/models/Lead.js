@@ -7,7 +7,7 @@ export const PRIORITIES = ['low', 'normal', 'high'];
 
 export default mongoose.model('Lead', new mongoose.Schema({
   name: { ...str, required: true, maxlength: 120 },
-  email: { ...str, required: true, maxlength: 200, lowercase: true, match: /^\S+@\S+\.\S+$/ },
+  email: { ...str, maxlength: 200, default: '', lowercase: true, match: /^\S+@\S+\.\S+$/ },
   phone: { ...str, maxlength: 40 },
   type: { ...str, maxlength: 60 },
   message: { ...str, required: true, maxlength: 5000 },
