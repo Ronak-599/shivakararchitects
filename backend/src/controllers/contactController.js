@@ -4,7 +4,11 @@ import { EMAIL, str, clip } from '../utils/text.js';
 
 export async function contact(req, res) {
   const b = req.body || {};
-  if (str(b.website)) return res.status(201).json({ ok: true }); // honeypot: bots fill hidden field
+  // honeypot: bots fill the hidden field; real visitors never see it
+  if (str(b.hp_extra_note) || str(b.website)) {
+    console.warn('Contact form dropped by honeypot filter');
+    return res.status(201).json({ ok: true });
+  }
   const data = {
     name: clip(b.name, 120), email: clip(b.email, 200).toLowerCase(), phone: clip(b.phone, 40),
     type: clip(b.type, 60), message: clip(b.message, 5000), source: 'website',
