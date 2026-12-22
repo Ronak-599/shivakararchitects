@@ -1,0 +1,50 @@
+[
+  {
+    "id": 7,
+    "label": "Boston Architectural College",
+    "tag": "Thesis · Selected",
+    "title": "Ar. Prajwal Sanjay Pawar’s Boston thesis selected for implementation by the Boston government",
+    "img": "/assets/images/boston-thesis/06.jpg",
+    "gallery": [
+      "/assets/images/boston-thesis/06.jpg",
+      "/assets/images/boston-thesis/07.jpg",
+      "/assets/images/boston-thesis/05.jpg",
+      "/assets/images/boston-thesis/01.jpg",
+      "/assets/images/boston-thesis/02.jpg",
+      "/assets/images/boston-thesis/03.jpg",
+      "/assets/images/boston-thesis/04.jpg"
+    ],
+    "text": "A high-rise student residence in Boston reimagined as a “Vertical Village”: legible neighbourhoods linked by an inhabited social spine, with community, academic and wellness spaces woven through the tower and stepped landscape terraces at every transition. Submitted for the Master of Architecture (M.Arch) at Boston Architectural College.",
+    "subtitle": "The Vertical Campus as Civic Infrastructure — Student Housing with Community Integration",
+    "facts": [
+      {
+        "k": "Institution",
+        "v": "Boston Architectural College"
+      },
+      {
+        "k": "Degree",
+        "v": "Master of Architecture"
+      },
+      {
+        "k": "Instructor",
+        "v": "Ralph Jackson, AIA"
+      },
+      {
+        "k": "Graduated",
+        "v": "May 22, 2026"
+      },
+      {
+        "k": "Site",
+        "v": "St. Cecilia St. & Scotia St., Boston (~12,200 sq ft footprint)"
+      }
+    ],
+    "highlights": [
+      "Answers the “double isolation” of international students — social disconnection from a new culture and spatial disconnection from efficiency-driven housing towers.",
+      "Vertical Village: the tower is organised into legible neighbourhoods connected by one inhabited social spine, with shared spaces instead of corridors.",
+      "Civic and community programmes anchor the lower levels; student housing sits above in smaller clusters.",
+      "Architecture studios, music rehearsal rooms and a working auditorium are layered through the section for cross-disciplinary exchange.",
+      "Stepped landscape terraces and open atriums bring daylight, nature and informal encounters at multiple heights.",
+      "Sited between Berklee College of Music and Boston Architectural College, beside the Mass Pike and rail cut, under 3 minutes from Hynes Convention Center station."
+    ]
+  }
+]

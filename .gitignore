@@ -1,0 +1,6 @@
+node_modules/
+frontend/dist/
+.env
+source-assets/
+backend/data/*.store.json
+deploy/

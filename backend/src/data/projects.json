@@ -1,0 +1,679 @@
+[
+  {
+    "id": "raigad-residency",
+    "name": "Raigad Residency",
+    "loc": "Malharwadi Road, Rahuri",
+    "region": "Rahuri",
+    "sector": "Apartments",
+    "year": 2025,
+    "status": "Completed",
+    "area": "40 × 2BHK Flats (G+5 Twin Towers)",
+    "client": "Matoshri Infrastructure",
+    "img": "/assets/images/Image%202025-10-15%20at%201.15.52%20PM.jpeg",
+    "gallery": [
+      "/assets/images/Image%202025-10-15%20at%201.15.52%20PM.jpeg",
+      "/assets/images/GS%20Final%20112.jpg.jpeg",
+      "/assets/images/GS%20Final%202.jpg%20(1).jpeg",
+      "/assets/images/GS%20Final%20111.jpg.jpeg",
+      "/assets/images/WhatsApp%20Image%202025-10-15%20at%201.15.52%20PM.jpeg"
+    ],
+    "summary": "Twin five-storey residential towers offering 40 luxury 2BHK apartments over full stilt parking at Sant Kavi Mahipatimaharaj Chowk, Rahuri.",
+    "services": [
+      "Architecture",
+      "Structural Engineering",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Located at Sant Kavi Mahipatimaharaj Chowk on Malharwadi Road in Rahuri, Raigad Residency comprises Towers A and B — each housing 20 two-bedroom residences (4 flats per floor across five levels) above dedicated covered stilt parking.",
+      "Projecting white frames and warm vertical recessed bands give rhythm to the twin facades, equipped with 6-person auto-door lifts, 25 KVA backup power, solar water heating (250L per flat), and landscaped gated entrances."
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Dusk Facade & Twin-Tower Massing",
+        "text": [
+          "Recessed balcony bays and double-height vertical stair cores anchor each wing while bringing natural ventilation deep into the 2BHK floor plates.",
+          "Warm architectural uplighting along the projecting corner pilasters transforms the twin blocks into a clear evening landmark."
+        ],
+        "img": "/assets/images/GS%20Final%20112.jpg.jpeg",
+        "caption": "Evening perspective of Towers A & B"
+      },
+      {
+        "type": "pair",
+        "imgs": [
+          [
+            "/assets/images/GS%20Final%20111.jpg.jpeg",
+            "Full daytime elevation sheet — Towers A & B"
+          ],
+          [
+            "/assets/images/GS%20Final%202.jpg%20(1).jpeg",
+            "Single tower detail showing stilt columns and illuminated corner bays"
+          ]
+        ]
+      },
+      {
+        "type": "wide",
+        "img": "/assets/images/WhatsApp%20Image%202025-10-15%20at%201.15.52%20PM.jpeg",
+        "caption": "Street frontage with gated entry portals and perimeter plantation"
+      }
+    ],
+    "credits": {
+      "Architect": "Ar. Prajwal S. Pawar (M.Arch, Boston Architectural College)",
+      "Civil Engineer": "Er. Sanjay B. Pawar"
+    },
+    "text": "Located on Malharwadi Road in Rahuri, Raigad Residency comprises Towers A and B housing 40 two-bedroom apartments over full covered stilt parking."
+  },
+  {
+    "id": "prafula-shelke-villa",
+    "name": "Shelke Villa",
+    "loc": "Rahuri, Maharashtra",
+    "region": "Rahuri",
+    "sector": "Bungalows",
+    "year": 2025,
+    "status": "In progress",
+    "area": "G+1 Mansion & Forecourt",
+    "client": "Shri Prafula S. Shelke",
+    "img": "/assets/images/SHALKE%20(1).jpg",
+    "gallery": [
+      "/assets/images/SHALKE%20(1).jpg",
+      "/assets/images/IMG-20240104-WA0066%20(1).jpg",
+      "/assets/images/IMG-20240102-WA0084.jpg"
+    ],
+    "summary": "A neoclassical manor residence set behind a formal fountain courtyard with a double-height pedimented portico.",
+    "services": [
+      "Architecture",
+      "Landscape",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Designed for Shri Prafula S. Shelke at Rahuri, the residence pairs classical symmetry—fluted Corinthian columns, triangular pediments and pitched terracotta roofs—with natural stone cladding.",
+      "A sweeping paved forecourt centres on a tiered water fountain and garden pavilion, framing the grand arrival portico and side outdoor terrace."
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Arrival Forecourt & Grounds",
+        "text": [
+          "The site layout separates vehicular circulation around a central manicured lawn island with a water fountain and shaded seating gazebo.",
+          "White decorative perimeter walls and classical lamp posts unify the estate from the dual entry gates to the main portico steps."
+        ],
+        "img": "/assets/images/IMG-20240104-WA0066%20(1).jpg",
+        "caption": "Aerial perspective of the landscaped forecourt and central fountain"
+      },
+      {
+        "type": "wide",
+        "img": "/assets/images/IMG-20240102-WA0084.jpg",
+        "caption": "Front-three-quarter perspective highlighting stone piers and upper terrace balconies"
+      }
+    ],
+    "credits": {
+      "Architect": "Ar. Prajwal Sanjay Pawar",
+      "Practice": "Shivakar Architects"
+    },
+    "text": "Designed for Shri Prafula S. Shelke at Rahuri, the residence pairs classical symmetry—fluted columns, triangular pediments and pitched roofs—with natural stone cladding."
+  },
+  {
+    "id": "gade-complex",
+    "name": "Gade Complex",
+    "loc": "Rahuri, Maharashtra",
+    "region": "Rahuri",
+    "sector": "Mixed-Use",
+    "year": 2024,
+    "status": "Completed",
+    "area": "G+3 Commercial & Residential",
+    "client": "Shri Raosaheb K. Gade",
+    "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%202.24.33%20AM.jpeg",
+    "gallery": [
+      "/assets/images/WhatsApp%20Image%202026-04-29%20at%202.24.33%20AM.jpeg",
+      "/assets/images/05.Gade%20Raosaheb%203D.jpeg",
+      "/assets/images/WhatsApp%20Image%202026-03-01%20at%201.26.48%20AM.jpeg"
+    ],
+    "summary": "A four-level commercial and residential landmark featuring glazed ground-floor retail showrooms and recessed upper apartments.",
+    "services": [
+      "Architecture",
+      "Structural Engineering",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Positioned along a primary road in Rahuri, Gade Complex raises double-height glazed retail bays on a wide stepped plinth for high street visibility.",
+      "Three residential levels above are composed with terracotta, ochre and deep espresso box frames, horizontal louvre screens and a central glazed stairwell tower."
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Street Retail & Rear Stilt Circulation",
+        "text": [
+          "While the main avenue facade presents uninterrupted shopfront glazing and bold vertical signage, the rear elevation opens into covered stilt parking and quiet residential balconies.",
+          "Vertical steel and masonry fins screen service ducts and side stairs while maintaining cross-ventilation."
+        ],
+        "img": "/assets/images/WhatsApp%20Image%202026-03-01%20at%201.26.48%20AM.jpeg",
+        "caption": "Rear residential and stilt-parking elevation"
+      },
+      {
+        "type": "wide",
+        "img": "/assets/images/05.Gade%20Raosaheb%203D.jpeg",
+        "caption": "Presentation perspective — Shri Raosaheb K. Gade, Rahuri"
+      }
+    ],
+    "credits": {
+      "Engineers & Architects": "Sanjay Pawar And Associates"
+    },
+    "text": "Positioned along a primary road in Rahuri, Gade Complex raises glazed retail bays on a stepped plinth beneath three residential levels."
+  },
+  {
+    "id": "harade-nalakar-complex",
+    "name": "Dr. Harade & Nalakar Shopping Complex",
+    "loc": "Rahuri, Maharashtra",
+    "region": "Rahuri",
+    "sector": "Mixed-Use",
+    "year": 2025,
+    "status": "In progress",
+    "area": "28 Shops, 2 Offices & 8 Flats (G+3)",
+    "client": "Shri Dr. Harade S.E. & Shri Nalakar R.G.",
+    "img": "/assets/images/1_DR.HardeDrawaing(Final).jpg",
+    "gallery": [
+      "/assets/images/1_DR.HardeDrawaing(Final).jpg",
+      "/assets/images/image%20(2).png"
+    ],
+    "summary": "A dual-road commercial and residential complex between Nagar-Manmad Highway and Old Deolali Road with 28 retail shops, two offices and eight apartments.",
+    "services": [
+      "Architecture",
+      "Commercial Planning",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Spanning a through-plot between Nagar-Manmad Highway and Old Deolali Road in Rahuri, the complex organises 14 retail shops around a 67'6\" × 21'6\" central parking bay on the Lower Ground Level, and another 14 shops plus two 535 sq.ft offices on the Upper Ground Level.",
+      "Above the commercial podium, the First and Second Floors each house four spacious apartments (with Living, Dining, Kitchen, Master Bedroom, Study and twin ventilation ducts) served by two lifts and staircases."
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Dual-Level Retail & Upper Living",
+        "text": [
+          "Wide external staircases and colonnaded walkways connect street pedestrians directly to the ground and elevated commercial bays.",
+          "Deep overhangs and recessed apartment balconies protect the upper residences from afternoon glare."
+        ],
+        "img": "/assets/images/image%20(2).png",
+        "caption": "Full-frame 3D exterior perspective of the residential and commercial complex"
+      }
+    ],
+    "plans": [
+      {
+        "type": "3D Perspective",
+        "title": "Rear Street 3D View (Old Deolali Road)",
+        "img": "/assets/plans/harade-nalakar-complex/back-view-3d.jpg",
+        "caption": "Dual-level commercial frontage and side stair core facing Old Deolali Road"
+      },
+      {
+        "type": "3D Drawing",
+        "title": "Final 3D Presentation View",
+        "img": "/assets/plans/harade-nalakar-complex/presentation-sheet.jpg",
+        "caption": "Official 3D architectural presentation — Sanjay Pawar And Associates, Engineers and Architects"
+      }
+    ],
+    "credits": {
+      "Engineers & Architects": "Sanjay Pawar And Associates"
+    },
+    "text": "Proposed between Nagar-Manmad Highway and Old Deolali Road in Rahuri, combining 28 shops, 2 offices and two upper residential storeys."
+  },
+  {
+    "id": "vijay-karpe-complex",
+    "name": "Vijay Karpe Complex",
+    "loc": "Rahuri, Maharashtra",
+    "region": "Rahuri",
+    "sector": "Mixed-Use",
+    "year": 2024,
+    "status": "Completed",
+    "area": "G+2 Commercial & Residential",
+    "client": "Shri Karpe Vijay Dinkar",
+    "img": "/assets/images/karpe.jpg",
+    "gallery": [
+      "/assets/images/karpe.jpg",
+      "/assets/images/image%20(3).png",
+      "/assets/images/2a.jpg"
+    ],
+    "summary": "A corner mixed-use development in Rahuri pairing six glazed ground-floor retail bays with cantilevered warm-ochre apartment balconies.",
+    "services": [
+      "Architecture",
+      "Elevation Design",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Designed for Shri Karpe Vijay Dinkar at Rahuri with a full-width stepped podium along the street, the complex houses six glass-fronted showrooms beneath two residential floors and rear covered stilt parking.",
+      "A central vertical slatted screen, double-height stairwell glazing at the rear and symmetrical circular facade motifs lend a crisp contemporary identity across all four elevations."
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Massing & Facade Study",
+        "text": [
+          "Before contextualising the streetscape, the volumetric study tested the interplay of white parapet bands, warm sandstone panels and dark bronze recesses.",
+          "Side balconies wrap the secondary road frontage to maximise daylight across every apartment."
+        ],
+        "img": "/assets/images/2a.jpg",
+        "caption": "Isolated 3D massing and material render"
+      },
+      {
+        "type": "wide",
+        "img": "/assets/images/image%20(3).png",
+        "caption": "Street-level showroom bays and residential upper floors"
+      }
+    ],
+    "plans": [
+      {
+        "type": "3D Perspective",
+        "title": "Rear & Side 3D Perspective",
+        "img": "/assets/plans/vijay-karpe-complex/rear-perspective-3d.jpg",
+        "caption": "Full 3D rear view showing covered stilt car parking, compound wall and corner balconies"
+      },
+      {
+        "type": "3D Study",
+        "title": "Early Volumetric & Material 3D Study",
+        "img": "/assets/plans/vijay-karpe-complex/volumetric-study.jpg",
+        "caption": "Initial neutral-palette 3D massing exploration"
+      },
+      {
+        "type": "3D Drawing",
+        "title": "Final 3D Presentation View",
+        "img": "/assets/plans/vijay-karpe-complex/presentation-sheet.jpg",
+        "caption": "Proposed construction of Shri Karpe Vijay Dinkar at Rahuri — Sanjay Pawar And Associates"
+      }
+    ],
+    "credits": {
+      "Engineers & Architects": "Sanjay Pawar And Associates"
+    },
+    "text": "Designed in Rahuri with a full-width stepped podium, Vijay Karpe Complex houses six glass-fronted showrooms beneath two residential floors."
+  },
+  {
+    "id": "pawar-brothers-residence",
+    "name": "Pawar Brothers Residence",
+    "loc": "Baragaon Nandur, Rahuri",
+    "region": "Baragaon Nandur",
+    "sector": "Bungalows",
+    "year": 2023,
+    "status": "Completed",
+    "area": "G+1 Contemporary Bungalow",
+    "client": "Shri Pawar Brothers",
+    "img": "/assets/images/Pawar%20Brothers-Final.jpg.jpeg",
+    "gallery": [
+      "/assets/images/Pawar%20Brothers-Final.jpg.jpeg"
+    ],
+    "summary": "A sculpted two-storey family bungalow uniting natural stone cladding, CNC jali accents and an angled rooftop pergola.",
+    "services": [
+      "Architecture",
+      "Interior Planning",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Set in Baragaon Nandur, Taluka Rahuri, this contemporary bungalow balances bold white interlocking frames with earthy brown, sand and stacked-stone surfaces.",
+      "An expansive upper-floor terrace shaded by timber-toned pergola rafters creates an airy outdoor lounge overlooking the quiet village street."
+    ],
+    "blocks": [
+      {
+        "type": "wide",
+        "img": "/assets/images/Pawar%20Brothers-Final.jpg.jpeg",
+        "caption": "Front street elevation — Shri Pawar Brothers, Baragaon Nandur, Tal. Rahuri"
+      }
+    ],
+    "credits": {
+      "Engineers & Architects": "Sanjay Pawar And Associates"
+    },
+    "text": "Set in Baragaon Nandur, this contemporary bungalow balances white interlocking frames with natural stone cladding and a shaded upper terrace."
+  },
+  {
+    "id": "vane-ramanna-bungalow",
+    "name": "Vane Ramanna Bungalow",
+    "loc": "Aradgaon, Maharashtra",
+    "region": "Aradgaon",
+    "sector": "Bungalows",
+    "year": 2023,
+    "status": "Completed",
+    "area": "G+1 Independent Bungalow",
+    "client": "Shri Vane Ramanna",
+    "img": "/assets/images/image.png",
+    "gallery": [
+      "/assets/images/image.png",
+      "/assets/images/2.jpg"
+    ],
+    "summary": "A modern two-storey bungalow at Aradgaon anchored by a cantilevered porch terrace, timber-clad entry recess and double-height portal frame.",
+    "services": [
+      "Architecture",
+      "Elevation Design",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Designed for Shri Vane Ramanna at Aradgaon, the residence organises living spaces behind a strong asymmetric composition of dark espresso frames and warm ochre masonry.",
+      "A deep column-supported car porch doubles as a generous first-floor sit-out balcony flanked by tall vertical stairwell glazing."
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Volumetric & Material Composition",
+        "text": [
+          "Horizontal groove lines, timber-look cladding around the entrance door and crisp white window surrounds break up the primary massing.",
+          "Stepped boundary walls with stone plinth bands tie the gated entry into the main house geometry."
+        ],
+        "img": "/assets/images/2.jpg",
+        "caption": "3D architectural elevation study on neutral backdrop"
+      }
+    ],
+    "plans": [
+      {
+        "type": "3D Drawing",
+        "title": "Final 3D Presentation View (Aradgaon)",
+        "img": "/assets/plans/vane-ramanna-bungalow/presentation-sheet.jpg",
+        "caption": "Shri Vane Ramanna at Aradgaon — Sanjay Pawar And Associates"
+      },
+      {
+        "type": "3D Study",
+        "title": "Initial 3D Form & Massing Study",
+        "img": "/assets/plans/vane-ramanna-bungalow/massing-study.jpg",
+        "caption": "Early volumetric block study establishing the cantilevered entry canopy"
+      },
+      {
+        "type": "3D Study",
+        "title": "Terracotta & Taupe 3D Palette Study",
+        "img": "/assets/plans/vane-ramanna-bungalow/terracotta-palette-study.jpg",
+        "caption": "Alternative warm terracotta and muted taupe 3D facade exploration"
+      },
+      {
+        "type": "3D Study",
+        "title": "Stone-Plinth 3D Compound Study",
+        "img": "/assets/plans/vane-ramanna-bungalow/stone-plinth-study.jpg",
+        "caption": "Material refinement adding natural stone cladding along the boundary wall plinth"
+      }
+    ],
+    "credits": {
+      "Engineers & Architects": "Sanjay Pawar And Associates"
+    },
+    "text": "Designed for Shri Vane Ramanna at Aradgaon, the residence features an asymmetric dark espresso portal frame, timber-clad entry and cantilevered porch terrace."
+  },
+  {
+    "id": "kharat-bungalow",
+    "name": "Kharat M.P. Bungalow",
+    "loc": "Kanhegaon, Maharashtra",
+    "region": "Kanhegaon",
+    "sector": "Bungalows",
+    "year": 2023,
+    "status": "Completed",
+    "area": "G+1 Pergola Bungalow",
+    "client": "Shri Kharat M.P.",
+    "img": "/assets/images/image%20(1).png",
+    "gallery": [
+      "/assets/images/image%20(1).png",
+      "/assets/plans/kharat-bungalow/presentation-sheet.jpg"
+    ],
+    "summary": "A sun-shaded two-storey residence at Kanhegaon defined by a sweeping white concrete pergola over its upper roof terrace.",
+    "services": [
+      "Architecture",
+      "Elevation Design",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Built for Shri Kharat M.P. at Kanhegaon, the bungalow pairs a wide covered driveway porch with an elevated open-air terrace framed by rhythmic pergola beams.",
+      "Circular wall cutouts, slit windows and warm wood-grained cladding soften the crisp geometric volumes across front and side elevations."
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "title": "3D Facade & Pergola Terrace",
+        "text": [
+          "The 3D perspective highlights vertical louvered balcony inserts and upper-level slit windows beneath the continuous pergola beam.",
+          "Warm sand plaster, chocolate timber accents and clean white fascia bands give the facade enduring warmth."
+        ],
+        "img": "/assets/plans/kharat-bungalow/presentation-sheet.jpg",
+        "caption": "3D architectural perspective — Shri Kharat M.P., Kanhegaon"
+      }
+    ],
+    "plans": [
+      {
+        "type": "3D Study",
+        "title": "Slate & Timber 3D Palette Study",
+        "img": "/assets/plans/kharat-bungalow/slate-palette-study.jpg",
+        "caption": "Charcoal-grey and warm cedar alternative 3D material study"
+      },
+      {
+        "type": "3D Study",
+        "title": "Cool Monochrome 3D Study",
+        "img": "/assets/plans/kharat-bungalow/grey-timber-study.jpg",
+        "caption": "Light grey plaster and dark slate trim 3D facade option"
+      },
+      {
+        "type": "3D Study",
+        "title": "Open Pergola Roof 3D Study",
+        "img": "/assets/plans/kharat-bungalow/pergola-variant-study.jpg",
+        "caption": "Alternative 3D terrace pergola overhang and corner window alignment"
+      }
+    ],
+    "credits": {
+      "Engineers & Architects": "Sanjay Pawar And Associates"
+    },
+    "text": "Built for Shri Kharat M.P. at Kanhegaon, the bungalow pairs a covered driveway porch with a sun-shaded upper terrace framed by rhythmic pergola beams."
+  },
+  {
+    "id": "angarkhe-residence",
+    "name": "Angarkhe Residence",
+    "loc": "Rahuri, Maharashtra",
+    "region": "Rahuri",
+    "sector": "Bungalows",
+    "year": 2024,
+    "status": "Completed",
+    "area": "G+1 Contemporary Residence",
+    "client": "Shri Angarkhe Sir",
+    "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.11.48%20AM.jpeg",
+    "gallery": [
+      "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.11.48%20AM.jpeg"
+    ],
+    "summary": "A monochrome-and-timber bungalow featuring a full-height stacked stone spine and cantilevered glass balcony.",
+    "services": [
+      "Architecture",
+      "Elevation Design",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Located in Rahuri for Shri Angarkhe Sir, this residence contrasts cool slate-grey and white plaster planes with rich horizontal wood cladding and a rugged dry-stone vertical pier.",
+      "Toughened glass balcony railings and planter troughs wrap the upper facade, keeping the terrace open to breeze and views."
+    ],
+    "blocks": [
+      {
+        "type": "wide",
+        "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.11.48%20AM.jpeg",
+        "caption": "Street perspective — Shri Angarkhe Sir, Rahuri"
+      }
+    ],
+    "credits": {
+      "Engineers & Architects": "Sanjay Pawar And Associates"
+    },
+    "text": "Located in Rahuri, this residence contrasts slate-grey and white plaster planes with horizontal wood cladding and a full-height stone pier."
+  },
+  {
+    "id": "tanpure-complex",
+    "name": "Tanpure Commercial & Residential Building",
+    "loc": "Rahuri, Maharashtra",
+    "region": "Rahuri",
+    "sector": "Mixed-Use",
+    "year": 2026,
+    "status": "In progress",
+    "area": "G+2 Mixed-Use Building",
+    "client": "Shri Tanpure Ashok R.",
+    "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.12.50%20AM.jpeg",
+    "gallery": [
+      "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.12.50%20AM.jpeg"
+    ],
+    "summary": "A symmetrical street-front mixed-use building pairing seven commercial shop bays with two deeply shaded apartment floors.",
+    "services": [
+      "Architecture",
+      "Structural Engineering",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Proposed for Shri Tanpure Ashok R. at Rahuri, the building establishes a clean commercial arcade at road level topped by two residential levels.",
+      "Deep navy-blue louvered flanking wings and a terracotta-red central pergola portal create a strong symmetrical street presence."
+    ],
+    "blocks": [
+      {
+        "type": "wide",
+        "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.12.50%20AM.jpeg",
+        "caption": "Front street elevation — Shri Tanpure Ashok R., Rahuri"
+      }
+    ],
+    "credits": {
+      "Engineers & Architects": "Sanjay Pawar And Associates"
+    },
+    "text": "Proposed at Rahuri, the building pairs seven ground-floor commercial bays with two residential floors framed by louvered wings and a rooftop pergola."
+  },
+  {
+    "id": "rahuri-boulevard-plaza",
+    "name": "Rahuri Boulevard Commercial Complex",
+    "loc": "Rahuri, Maharashtra",
+    "region": "Rahuri",
+    "sector": "Mixed-Use",
+    "year": 2024,
+    "status": "Completed",
+    "area": "G+2 Multi-Bay Complex",
+    "client": "Private Commercial Consortium",
+    "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.14.56%20AM.jpeg",
+    "gallery": [
+      "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.14.56%20AM.jpeg"
+    ],
+    "summary": "An extended avenue-front commercial arcade and residential complex punctuated by twin glazed stairwell towers.",
+    "services": [
+      "Architecture",
+      "Urban Frontage",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Stretching along a main commercial boulevard, this multi-bay building organises banks, showrooms and retail units behind a continuous raised colonnade.",
+      "Above the arcade, two residential storeys step forward with shaded corner wrap-around balconies, warm terracotta walls and twin vertical staircores."
+    ],
+    "blocks": [
+      {
+        "type": "wide",
+        "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.14.56%20AM.jpeg",
+        "caption": "Full avenue elevation showing continuous ground-floor retail colonnade and twin stair towers"
+      }
+    ],
+    "credits": {
+      "Practice": "Shivakar Architects"
+    },
+    "text": "An extended commercial-cum-residential street block with a raised retail colonnade and two upper residential levels."
+  },
+  {
+    "id": "shelke-jr-residence",
+    "name": "Shelke J.R. Residence",
+    "loc": "Malharwadi Road, Rahuri",
+    "region": "Rahuri",
+    "sector": "Apartments",
+    "year": 2026,
+    "status": "In progress",
+    "area": "G+2 Multi-Family Residence",
+    "client": "Shri Shelke J.R.",
+    "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.43.24%20AM.jpeg",
+    "gallery": [
+      "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.43.24%20AM.jpeg"
+    ],
+    "summary": "A three-storey corner apartment residence anchored by a triple-height glazed stairwell tower on Malharwadi Road.",
+    "services": [
+      "Architecture",
+      "Structural Engineering",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Proposed along Malharwadi Road in Rahuri for Shri Shelke J.R., the three-storey residence wraps around a central vertical circulation shaft flooded with daylight.",
+      "Projecting corner balconies, warm taupe and cream frames, and slatted parapet walls give every apartment generous outdoor space."
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Vertical Daylight & Corner Balconies",
+        "text": [
+          "The central stairwell glazing acts as a vertical lantern while separating each floor into calm, private living wings.",
+          "A patterned masonry and steel compound wall defines the street edge and entry gates."
+        ],
+        "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.43.24%20AM.jpeg",
+        "caption": "Proposed construction of Shri Shelke J.R., Malharwadi Road, Rahuri"
+      }
+    ],
+    "credits": {
+      "Engineers & Architects": "Sanjay Pawar And Associates"
+    },
+    "text": "Proposed along Malharwadi Road in Rahuri, this three-storey residence wraps around a triple-height glazed stairwell shaft."
+  },
+  {
+    "id": "jali-courtyard-residence",
+    "name": "Jali Screen Residence",
+    "loc": "Maharashtra, India",
+    "region": "Maharashtra",
+    "sector": "Apartments",
+    "year": 2026,
+    "status": "In progress",
+    "area": "G+2 Urban Residence",
+    "client": "Private Client",
+    "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.02.44%20AM.jpeg",
+    "gallery": [
+      "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.02.44%20AM.jpeg"
+    ],
+    "summary": "A three-storey contemporary residence wrapped in botanical laser-cut jali screens, vertical planters and glass balconies.",
+    "services": [
+      "Architecture",
+      "Facade Design",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Designed for an urban plot, the three-storey building uses perforated white jali panels to filter harsh western sun while preserving privacy for stacked balconies.",
+      "Warm timber ceiling soffits, recessed cove lighting and integrated green wall strips soften the textured stone and mocha plaster facade."
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "title": "Biophilic Screens & Facade Craft",
+        "text": [
+          "Alternating jali screens and glass balustrades create layered depth across all three residential levels.",
+          "At street level, a sculptural interlocking white boundary wall and patterned metal gate echo the facade motifs."
+        ],
+        "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.02.44%20AM.jpeg",
+        "caption": "Three-storey facade with botanical jali screens and vertical gardens"
+      }
+    ],
+    "credits": {
+      "Practice": "Shivakar Architects"
+    },
+    "text": "A three-storey contemporary residence wrapped in perforated jali screens, vertical green walls and timber-lined balconies."
+  },
+  {
+    "id": "triplex-row-houses",
+    "name": "Triplex Row Houses",
+    "loc": "Maharashtra, India",
+    "region": "Maharashtra",
+    "sector": "Apartments",
+    "year": 2026,
+    "status": "In progress",
+    "area": "3-Unit Duplex Row Villas",
+    "client": "Private Housing Development",
+    "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.02.18%20AM.jpeg",
+    "gallery": [
+      "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.02.18%20AM.jpeg"
+    ],
+    "summary": "Three rhythmic two-storey row houses combining random-rubble stone piers, timber soffits and an exterior spiral terrace stair.",
+    "services": [
+      "Architecture",
+      "Housing Masterplan",
+      "3D Visualisation"
+    ],
+    "overview": [
+      "Conceived as a cohesive cluster of three duplex row villas, the scheme repeats a crisp modular rhythm of slate-grey volumes, white balcony projections and stone party walls.",
+      "Each home steps directly from the street up to a sheltered timber-lined entry porch, with an upper terrace accessible via a sculptural spiral stair on the corner unit."
+    ],
+    "blocks": [
+      {
+        "type": "wide",
+        "img": "/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.02.18%20AM.jpeg",
+        "caption": "Cluster elevation showing three modular duplex residences and stone piers"
+      }
+    ],
+    "credits": {
+      "Practice": "Shivakar Architects"
+    },
+    "text": "A cohesive cluster of three two-storey row houses uniting random-rubble stone piers, timber soffits and crisp white terrace projections."
+  }
+]
