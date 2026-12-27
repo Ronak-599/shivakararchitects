@@ -8,6 +8,7 @@ import InteriorsPage from '@/pages/InteriorsPage';
 import StudioPage from '@/pages/StudioPage';
 import NewsPage from '@/pages/NewsPage';
 import ContactPage from '@/pages/ContactPage';
+import ConstructionPage from '@/pages/ConstructionPage';
 import NotFoundPage from '@/pages/NotFoundPage';
 
 export default function App() {
@@ -24,6 +25,7 @@ export default function App() {
         <Route path="/studio" element={<StudioPage />} />
         <Route path="/news" element={<NewsPage />} />
         <Route path="/contact" element={<ContactPage />} />
+        <Route path="/construction" element={<ConstructionPage />} />
         <Route path="/home" element={<Navigate to="/" replace />} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
