@@ -1,6 +1,6 @@
 export const IMG = {
   a: '/assets/images/Image%202025-10-15%20at%201.15.52%20PM.jpeg',
-  b: '/assets/images/SHALKE%20(1).jpg',
+  b: '/assets/images/vale-villa-front-hd.jpg',
   c: '/assets/images/WhatsApp%20Image%202026-04-29%20at%202.24.33%20AM.jpeg',
   d: '/assets/images/1_DR.HardeDrawaing(Final).jpg',
   e: '/assets/images/karpe.jpg',
@@ -14,7 +14,7 @@ export const IMG = {
   m: '/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.02.44%20AM.jpeg',
   n: '/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.14.56%20AM.jpeg',
   o: '/assets/images/WhatsApp%20Image%202026-04-29%20at%2011.43.24%20AM.jpeg',
-  p: '/assets/images/IMG-20240104-WA0066%20(1).jpg',
+  p: '/assets/images/vale-villa-aerial.jpg',
 } as const;
 
 export const FEATURED: readonly string[] = [

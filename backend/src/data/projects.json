@@ -64,20 +64,20 @@
     "text": "Located on Malharwadi Road in Rahuri, Raigad Residency comprises Towers A and B housing 40 two-bedroom apartments over full covered stilt parking."
   },
   {
-    "id": "prafula-shelke-villa",
-    "name": "Shelke Villa",
+    "id": "vale-villa",
+    "name": "Vale Villa",
     "loc": "Rahuri, Maharashtra",
     "region": "Rahuri",
     "sector": "Bungalows",
     "year": 2025,
     "status": "In progress",
     "area": "G+1 Mansion & Forecourt",
-    "client": "Shri Prafula S. Shelke",
-    "img": "/assets/images/SHALKE%20(1).jpg",
+    "client": "Mr. Aniket Vane",
+    "img": "/assets/images/vale-villa-front-hd.jpg",
     "gallery": [
-      "/assets/images/SHALKE%20(1).jpg",
-      "/assets/images/IMG-20240104-WA0066%20(1).jpg",
-      "/assets/images/IMG-20240102-WA0084.jpg"
+      "/assets/images/vale-villa-front-hd.jpg",
+      "/assets/images/vale-villa-aerial.jpg",
+      "/assets/images/vale-villa-front.jpg"
     ],
     "summary": "A neoclassical manor residence set behind a formal fountain courtyard with a double-height pedimented portico.",
     "services": [
@@ -86,7 +86,7 @@
       "3D Visualisation"
     ],
     "overview": [
-      "Designed for Shri Prafula S. Shelke at Rahuri, the residence pairs classical symmetry—fluted Corinthian columns, triangular pediments and pitched terracotta roofs—with natural stone cladding.",
+      "Designed for Mr. Aniket Vane at Rahuri, the residence pairs classical symmetry—fluted Corinthian columns, triangular pediments and pitched terracotta roofs—with natural stone cladding.",
       "A sweeping paved forecourt centres on a tiered water fountain and garden pavilion, framing the grand arrival portico and side outdoor terrace."
     ],
     "blocks": [
@@ -97,12 +97,12 @@
           "The site layout separates vehicular circulation around a central manicured lawn island with a water fountain and shaded seating gazebo.",
           "White decorative perimeter walls and classical lamp posts unify the estate from the dual entry gates to the main portico steps."
         ],
-        "img": "/assets/images/IMG-20240104-WA0066%20(1).jpg",
+        "img": "/assets/images/vale-villa-aerial.jpg",
         "caption": "Aerial perspective of the landscaped forecourt and central fountain"
       },
       {
         "type": "wide",
-        "img": "/assets/images/IMG-20240102-WA0084.jpg",
+        "img": "/assets/images/vale-villa-front.jpg",
         "caption": "Front-three-quarter perspective highlighting stone piers and upper terrace balconies"
       }
     ],
@@ -110,7 +110,7 @@
       "Architect": "Ar. Prajwal Sanjay Pawar",
       "Practice": "Shivakar Architects"
     },
-    "text": "Designed for Shri Prafula S. Shelke at Rahuri, the residence pairs classical symmetry—fluted columns, triangular pediments and pitched roofs—with natural stone cladding."
+    "text": "Designed for Mr. Aniket Vane at Rahuri, the residence pairs classical symmetry—fluted columns, triangular pediments and pitched roofs—with natural stone cladding."
   },
   {
     "id": "gade-complex",

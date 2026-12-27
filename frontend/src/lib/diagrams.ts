@@ -208,7 +208,7 @@ DG['raigad-residency'] = a => {
   ];
 };
 
-DG['prafula-shelke-villa'] = a => {
+DG['vale-villa'] = a => {
   const { C, box, gable, site, arrow, patch, cols } = a;
   const S0 = site(-1, -1, 13, 12);
   const court = patch(1, 5.5, 11, 11, '#f0ece3');

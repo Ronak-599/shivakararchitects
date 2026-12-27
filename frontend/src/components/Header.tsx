@@ -213,6 +213,8 @@ export default function Header({
           onClick={() => {
             setMenu(false);
             setOpen(true);
+            // Already home: the route doesn't change, so scroll up ourselves
+            if (pathname === '/') window.scrollTo({ top: 0 });
           }}
         >
           <img src={mark} alt="Shivakar Architects" />

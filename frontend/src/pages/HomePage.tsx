@@ -40,7 +40,9 @@ export default function HomePage() {
 
   return (
     <>
-      {featured.length > 0 && <Hero slides={featured} />}
+      {/* Hold the hero's space while projects load, or the process section shows first
+          and stays in view when the hero is inserted above it */}
+      {featured.length > 0 ? <Hero slides={featured} /> : pending && <div className="hero" aria-hidden="true" />}
       <BuildProcess />
       <section className="intro">
         <aside className="rv intro-aside">

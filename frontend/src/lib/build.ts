@@ -94,12 +94,13 @@ export function mountBuild(): () => void {
       o +=
         `<g transform="translate(0 42)" opacity="${lab}"><path d="M400 632H1012M400 622v20M1012 622v20M1250 178V615M1240 178h20M1240 615h20M778 70v22M768 92h20" stroke="${ACC}" stroke-width="2" fill="none"/>` +
         `<path d="M720 330H620M700 580H520M985 330H1110" stroke="${INK}" stroke-width="1" fill="none"/>` +
-        text(706, 658, 'FRONT ELEVATION · WIDTH') +
-        text(1238, 205, 'HEIGHT', 'end') +
-        text(612, 326, 'STUDIO', 'end') +
-        text(512, 576, 'LOUNGE', 'end') +
-        text(1118, 336, 'VERTICAL FINS', 'start') +
-        text(900, 100, 'HALO RING', 'start') +
+        text(706, 658, '3D ELEVATION · WIDTH') +
+        text(1238, 205, 'CONSTRUCTION', 'end') +
+        text(612, 326, 'COMMERCIAL', 'end') +
+        text(512, 576, 'RESIDENTIAL', 'end') +
+        text(1118, 326, 'FACADE', 'start') +
+        text(1118, 348, 'TREATMENT', 'start') +
+        text(900, 100, 'GEOMETRY', 'start') +
         '</g>';
     }
     return `<g transform="${PLACE}" opacity="${fade}">${o}</g>`;

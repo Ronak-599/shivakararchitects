@@ -1,14 +1,15 @@
 import { useState, type FormEvent } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { LINKS } from './Header';
 import { postJson, sectors } from '@/lib/data';
 import type { Project } from '@/types';
 
-const SERVICES: readonly [string, string][] = [
-  ['Architecture', 'M4 20L20 4v16zM11 17h6v-6z'],
-  ['Interiors', 'M5 11V7a2 2 0 012-2h10a2 2 0 012 2v4M3 11h3v4h12v-4h3v7H3zM6 18v2M18 18v2'],
-  ['Engineering', 'M4 15a8 8 0 0116 0zM2 15h20M10 7V4h4v3M8 19h8'],
-  ['Construction', 'M3 20h18M5 20v-9h4v9M10 20V4h4v16M15 20V9h4v11'],
+// Engineering and construction have no page of their own yet; both open the Studio page
+const SERVICES: readonly [string, string, string][] = [
+  ['Architecture', '/projects', 'M4 20L20 4v16zM11 17h6v-6z'],
+  ['Interiors', '/interiors', 'M5 11V7a2 2 0 012-2h10a2 2 0 012 2v4M3 11h3v4h12v-4h3v7H3zM6 18v2M18 18v2'],
+  ['Engineering', '/studio', 'M4 15a8 8 0 0116 0zM2 15h20M10 7V4h4v3M8 19h8'],
+  ['Construction', '/studio', 'M3 20h18M5 20v-9h4v9M10 20V4h4v16M15 20V9h4v11'],
 ];
 
 function Newsletter() {
@@ -48,16 +49,24 @@ function Newsletter() {
 }
 
 export default function Footer({ projects }: { projects: Project[] }) {
+  const { pathname } = useLocation();
+
   return (
     <footer>
       <div className="services">
-        {SERVICES.map(([name, d]) => (
-          <div key={name}>
+        {SERVICES.map(([name, to, d]) => (
+          <Link
+            key={name}
+            to={to}
+            onClick={() => {
+              if (pathname === to) window.scrollTo({ top: 0 });
+            }}
+          >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round">
               <path d={d} />
             </svg>
             <span>{name}</span>
-          </div>
+          </Link>
         ))}
       </div>
       <div className="cols">

@@ -92,8 +92,7 @@ export default function StudioPage() {
               Master of Architecture (M.Arch) from Boston Architectural College.
             </p>
             <p>
-              Prajwal submitted a thesis in Boston, which was selected for implementation
-              by the Boston government.{' '}
+              Prajwal’s thesis in Boston, USA is appreciated by Boston juries.{' '}
               <Link className="link" to="/news">
                 See the thesis
               </Link>
@@ -109,8 +108,7 @@ export default function StudioPage() {
                 <dd>
                   M.Arch, Boston Architectural College
                   <br />
-                  Thesis submitted in Boston, selected for implementation by the Boston
-                  government
+                  Thesis in Boston, USA, appreciated by Boston juries
                 </dd>
               </div>
               <div>
@@ -135,7 +133,7 @@ export default function StudioPage() {
             <span>2025</span>
           </li>
           <li>
-            <span>Shelke Villa — Portico &amp; Courtyard Residence, Rahuri</span>
+            <span>Vale Villa — Portico &amp; Courtyard Residence, Rahuri</span>
             <span>2025</span>
           </li>
           <li>

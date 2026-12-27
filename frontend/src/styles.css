@@ -558,8 +558,9 @@ header.site .nav a:hover,header.site .nav a.on{color:var(--acc)}
 .overlay{background:#0e110f}
 footer{background:#0b0e0c;border-top:1px solid var(--acc)}
 .services{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:50px;padding-bottom:36px;border-bottom:1px solid var(--line)}
-.services div{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--acc);border-left:1px solid var(--line)}
-.services div:first-child{border:0}
+.services a{padding:0;display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--acc);border-left:1px solid var(--line)}
+.services a:first-child{border:0}
+.services a:hover span,.services a:focus-visible span{color:var(--acc)}
 .services svg{width:38px;height:38px}
 .services span{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#eef1ec}
 #bLogo{mix-blend-mode:normal!important;border-radius:0!important}
